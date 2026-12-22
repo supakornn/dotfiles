@@ -79,6 +79,9 @@ LazyVim's standard keymaps are retained except for the shortcuts in
 Syntax parsers also cover Gradle's Groovy/Kotlin scripts, Maven XML, JSON, YAML,
 HTML, CSS, Markdown, and common config files.
 
+Java buffers default to four-space indentation. A project's `.editorconfig` can
+override this; formatter settings are unchanged.
+
 ### Copier / Jinja templates
 
 `HiPhish/jinja.vim` highlights Jinja expressions, statements, and comments alongside
@@ -127,7 +130,8 @@ nvim --headless '+luafile ~/.config/nvim/scripts/verify-jinja.lua'
 ## Deliberately disabled
 
 - Formatting on save (`vim.g.autoformat = false`). Manual formatting remains available;
-  formatter availability depends on the language and project tooling.
+  formatter availability depends on the language and project tooling. For XML (including
+  Maven POMs), press `<Space>cf` to format with macOS’s built-in `/usr/bin/xmllint`.
 - Debugging, test runners, and extra background linters.
 - Inlay hints/code lenses and automatic Rust `cargo check` on save.
 - Background plugin-update checks and LuaRocks plugin installation.

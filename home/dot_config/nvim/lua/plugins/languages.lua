@@ -77,7 +77,16 @@ return {
       ensure_installed = { "rust", "c_sharp", "asm", "groovy" },
     },
   },
-  -- Keep only the base manual formatter. LSPs have their own installer below.
+  {
+    "stevearc/conform.nvim",
+    opts = {
+      formatters_by_ft = { xml = { "xmllint" } },
+      formatters = {
+        xmllint = { command = "/usr/bin/xmllint", prepend_args = { "--nonet" } },
+      },
+    },
+  },
+  -- Only StyLua needs to be installed by Mason; xmllint ships with macOS.
   {
     "mason-org/mason.nvim",
     opts = function(_, opts)
