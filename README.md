@@ -33,11 +33,3 @@ Both profiles include Base. `dot` refuses profile switches and leaves existing s
 Homebrew owns apps and standalone tools, Mise owns runtimes, and chezmoi owns [config](home/). Pi packages, [agent skills](packages/skills.json), Cua, and REA use their own installers.
 
 Credentials and local state stay unmanaged. Back up customizations to managed MCP entries; `--force` skips prompts and makes no backups. To roll back, restore prior sources or backups, then preview and apply.
-
-## Rex
-
-Homebrew installs [`rex-app`](https://formulae.brew.sh/cask/rex-app) on both Macs (macOS 15+). If you installed Rex manually, review the existing app and `rex` CLI before migrating; `dot` does not remove them.
-
-`dot apply` syncs Rex preferences outside the chezmoi diff; use `dot doctor` to check them. Relaunch Rex after applying, then run `rex config check && rex config reload` for Lua bindings. App-recorded shortcuts stay local.
-
-If a palette is missing, import it from `~/.config/rex/themes/` in Rex **Settings → Themes**, then reapply. `dot` can import missing palettes if Rex is open and Remote Control is already enabled.
