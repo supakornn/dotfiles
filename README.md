@@ -15,7 +15,7 @@ cd ~/Documents/dotfiles
 | Scope | What it adds |
 | --- | --- |
 | [Base](packages/Brewfile.base) | Shared apps, runtimes, configs, Pi packages, skills, and Cua |
-| [Personal](packages/Brewfile.personal) | Extra apps, GitHub CLI/MCP, REA with Ghidra, and research MCPs |
+| [Personal](packages/Brewfile.personal) | Extra apps, FreeRDP, GitHub CLI/MCP, REA with Ghidra, and research MCPs |
 | [Work](packages/Brewfile.work) | No extra packages. Manages only Cua MCP; sets no Pi provider or model defaults. |
 
 Both profiles include Base. `dot` refuses profile switches and leaves existing software in place.

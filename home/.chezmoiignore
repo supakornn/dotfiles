@@ -1,6 +1,8 @@
 {{ if ne .profile "personal" }}
 .agents/skills/reverse-engineer-anything
+.config/fish/functions/rdp-ubuntu.fish
 {{ end }}
+.config/fish/rdp-ubuntu.local
 # Editor-local agent state is never configuration, in either profile.
 .config/nvim/.pi
 # Lazy owns each machine's plugin pins.

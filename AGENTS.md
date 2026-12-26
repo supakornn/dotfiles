@@ -111,7 +111,10 @@ The currently selected profile on this Mac does not determine repository policy.
 5. Repository editing, committing, or opening a PR does not authorize deployment
    to the live Mac. Ask before live `init`/`apply`, runtime/package installation,
    or replacing existing configs. `--force` skips prompts and makes no backups.
-6. Keep instructions in README. When asked for a PR, use a feature branch and
+6. Keep `README.md` minimal: repository setup, `dot` commands, and a brief
+   profile overview. Do not add per-tool setup sections (including FreeRDP/
+   `rdp-ubuntu`); give tool-specific instructions in the conversation instead.
+7. When asked for a PR, use a feature branch and
    include the complete Base/Personal/Work map, ownership, migration/rollback
    cautions, commands/tests, limitations, and whether live configuration changed.
    Leave merge and live adoption to the user unless explicitly authorized.
